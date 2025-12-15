@@ -46,17 +46,7 @@ namespace _9131_question
         //example5: l2-> null  return true in any case
         public static bool IsContained(Node<int> l1, Node<int> l2)
         {
-            if (l2 == null) return true;
-            while (l1 != null && l2.GetValue() != l1.GetValue()) //find match of l2 head
-                l1 = l1.GetNext();
-            if (l1 == null) return false; //didn't find match of l2 head
-            while (l1 != null && l2 != null)
-            {
-                if (l2.GetValue() != l1.GetValue()) return false;
-                l2 = l2.GetNext();
-                l1 = l1.GetNext();
-            }
-            return l2 == null;
+            return true;
 
         }
     }
